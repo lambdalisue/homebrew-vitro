@@ -1,15 +1,19 @@
 # homebrew-vitro
 
-Homebrew tap for [`vitro`](https://github.com/lambdalisue/vitro) — disposable
-development VMs driven from a CLI.
+[vitro](https://github.com/lambdalisue/vitro) has moved to
+[lambdalisue/homebrew-tap](https://github.com/lambdalisue/homebrew-tap), which
+holds every project of the author. This tap no longer ships it.
+
+To install it:
 
 ```sh
-brew install lambdalisue/vitro/vitro
+brew install lambdalisue/tap/vitro
 ```
 
-It brings QEMU along, and installs the shell completions.
+To move an install made from this tap:
 
-`Formula/vitro.rb` is generated: the vitro release workflow renders it from
-`packaging/homebrew/vitro.rb` on every published release, pointing at that
-release's prebuilt archives (macOS and Linux, x86_64 and arm64). Do not edit it
-here — edit the template in the vitro repository instead.
+```sh
+brew tap lambdalisue/tap
+brew reinstall lambdalisue/tap/vitro
+brew untap lambdalisue/vitro
+```
